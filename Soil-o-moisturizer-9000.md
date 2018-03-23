@@ -7,3 +7,5 @@ Many ideas were considered for the project, but an automatic watering system see
 ![first sketch](https://raw.githubusercontent.com/TheMedin/Som9k/master/som9k.png)
 
 Valve is implemented by squeezing the tube shut with a servo controlled by the micro controller.
+
+Other ideas we considered included surveillance robot and solar panel turning robot, among other things.
