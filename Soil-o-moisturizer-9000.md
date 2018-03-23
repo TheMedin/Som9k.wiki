@@ -7,3 +7,5 @@ Soil-o-moisturizer 9000 is a device for automatically watering a plant. This is 
 Many ideas were considered for the project, but an automatic watering system seemed like a good candidate due to its relative simplicity and usefulness. The gravity-driven approach was chosen for its simplicity.
 
 ![first sketch](https://raw.githubusercontent.com/TheMedin/Som9k/master/som9k.png)
+
+Valve is implemented by squeezing the tube with a servo controlled by the micro controller.
