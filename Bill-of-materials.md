@@ -1,6 +1,6 @@
 # Bill of materials
 
-## Electronic components
+## Electronic components, Work in progress
 * 1 x Arduino Uno	1050-1024-ND
 * 1 x Micro servo motor	2214601
 * 1 x Battery holder	BH26AASF-ND
